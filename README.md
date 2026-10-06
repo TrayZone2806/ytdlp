@@ -9,17 +9,17 @@ This project allows you to download various media from YT and Spotify. Check out
 - spotdl
 
 # Installation:   
-1. Maak een venv-omgeving:
+1. Initialise venv:
 ```bash
 python -m venv venv
 ```
 
-2. Activeer de omgeving:
+2. Activate venv:
 ```bash
 source ./venv/Scripts/activate
 ```
 
-3. Installeer dependencies:
+3. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
