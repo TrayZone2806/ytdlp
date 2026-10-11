@@ -2,7 +2,8 @@
 ## TrayZone
 
 
-This project allows you to download various media from YT and Spotify. Check out the options inside the code if you wish to change aspect ratios and quality.
+This project allows you to download various media from YT and Spotify. Check out the options inside the code if you wish to change aspect ratios and quality.    
+This script uses ytdlp and spotdl to fetch and download media. This is a CLI program made with Click.     
 # Prerequisites
 - ffmpeg
 - ytdlp
@@ -40,7 +41,7 @@ Download multiple videos to mp3: `python main.py [PATH TO .txt] yt_mp3` (Make su
 
 ## Spotify
 Download a single YT video to mp4: `python main.py [LINK] spotify`      
-Download a single YT video to mp3: `python main.py [LINK]spotify`       
+Download a single YT video to mp3: `python main.py [LINK] spotify`       
 
 Download multiple videos to mp4: `python main.py [PATH TO .txt] spotify` (Make sure to seperate URL's with enters!)       
 Download multiple videos to mp3: `python main.py [PATH TO .txt] spotify` (Make sure to seperate URL's with enters!)      
