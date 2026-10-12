@@ -29,6 +29,8 @@ def main(source: str, file_format: str) -> None:
     try:
         if file_format == "spotify":
             spotdl = Spotdl(
+                client_id=None,
+                client_secret=None,
                 downloader_settings={
                     "output": os.path.join(
                         OUTPUT_DIR, "{artists} - {title}.{output-ext}"

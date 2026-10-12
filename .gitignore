@@ -1,6 +1,7 @@
 *.mp4
 *.mp3
 urls.txt
+output/
 
 
 # Byte-compiled / optimized / DLL files
