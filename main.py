@@ -67,10 +67,10 @@ def main(source: str, file_format: str) -> None:
             with YoutubeDL(ydl_opts) as ydl:
                 ydl.download(sources)
 
-        click.echo(f"\nDownload voltooid. Opgeslagen in ./{OUTPUT_DIR}/")
+        click.echo(f"\nProgram end. All media saved in ./{OUTPUT_DIR}/")
 
     except Exception as e:
-        click.echo(f"Fout tijdens verwerking: {e}", err=True)
+        click.echo(f"Error during run: {e}", err=True)
         sys.exit(1)
 
 
