@@ -9,6 +9,10 @@ This script uses ytdlp and spotdl to fetch and download media. This is a CLI pro
 - ytdlp
 - spotdl
 
+## You can use a Windows package manager like Chocolatey to download these software:      
+In an elevated shell: `choco install [Package]`      
+Example: `choco install ffmpeg`    
+
 # Installation:   
 1. Initialise venv:
 ```bash
